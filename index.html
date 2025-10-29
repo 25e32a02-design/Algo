@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💀 Calaverita Digital 💻</title>
+<style>
+  body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(120deg, #2b1055, #7597de);
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    transition: background 0.5s ease;
+  }
+
+  h1 {
+    color: #ff4c4c;
+    text-shadow: 2px 2px #000;
+    font-size: 2.8em;
+    margin-bottom: 15px;
+  }
+
+  #calaverita {
+    font-size: 1.3em;
+    line-height: 1.8em;
+    margin: 25px auto;
+    width: 80%;
+    min-height: 160px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 20px #ff4c4c;
+    transition: background 0.6s, color 0.6s;
+  }
+
+  button {
+    background-color: #ffcc00;
+    color: #000;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1.1em;
+    border-radius: 12px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.3s;
+  }
+
+  button:hover {
+    transform: scale(1.1);
+    background-color: #ffaa00;
+  }
+
+  .imagenes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+
+  .imagenes img {
+    width: 260px;
+    border-radius: 20px;
+    border: 3px solid #fff;
+    box-shadow: 0 0 20px #00ffff;
+    transition: transform 0.4s;
+  }
+
+  .imagenes img:hover {
+    transform: scale(1.1) rotate(2deg);
+  }
+</style>
+</head>
+<body>
+
+<h1>💀 Calaverita Digital 💻</h1>
+
+<div id="calaverita">
+  Da clic en el botón para comenzar la calaverita...
+</div>
+
+<button onclick="mostrarEstrofa()">📜 Mostrar estrofa</button>
+
+<div class="imagenes">
+  <img src="https://content.imageresizer.com/images/memes/Hacker-man-meme-3.jpg" alt="Hacker con laptop">
+  <img src="https://i.pinimg.com/originals/e8/53/b3/e853b3c1ec1aeffc3300eaf014e424fd.jpg" alt="Catrina hacker">
+</div>
+
+<script>
+const estrofas = [
+  `Elías de sistemas de cómputo,<br>
+  trabajaba día y noche,<br>
+  jamás se imaginó,<br>
+  que la Calaca le haría un reproche.`,
+
+  `Entre cables, bugs y pantallas,<br>
+  la huesuda quiso entrar,<br>
+  “¡Formatea tu vida, Elías!”,<br>
+  le dijo al intentar hackear.`,
+
+  `Ya no más teléfonos ni tablets,<br>
+  ni computadoras que arreglar,<br>
+  que tus datos se borren del disco,<br>
+  y tu cuenta voy a cerrar.`,
+
+  `Un momento —dice Drake a la Parca—,<br>
+  ¡no cierres el servidor!,<br>
+  que los alumnos compilan sueños,<br>
+  y estudian con gran fervor.`,
+
+  `La Catrina teclea risueña,<br>
+  sube su código a la red,<br>
+  infecta con su virus la nube,<br>
+  y deja un mensaje en la web:<br><br>
+  “Aquí enseño programación,<br>
+  IA y redes con devoción,<br>
+  que en la Vasconcelos no hay falla,<br>
+  ¡serán los mejores en la nación!”`
+];
+
+let indice = 0;
+
+function mostrarEstrofa() {
+  const div = document.getElementById('calaverita');
+
+  if (indice < estrofas.length) {
+    div.innerHTML = estrofas[indice];
+    // Cambiar colores del fondo de forma aleatoria
+    document.body.style.background = 
+      `linear-gradient(120deg, hsl(${Math.random() * 360}, 80%, 60%), hsl(${Math.random() * 360}, 70%, 50%))`;
+    indice++;
+  } else {
+    div.innerHTML = "💀 Fin de la calaverita digital 💀";
+  }
+}
+</script>
+
+</body>
+</html>
